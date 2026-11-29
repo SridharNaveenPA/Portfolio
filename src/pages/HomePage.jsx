@@ -7,10 +7,7 @@ import { useNavigate } from 'react-router-dom';
 import { ArrowRight, Instagram, Mail, WhatsApp } from '../components/ui/Icons';
 import '../styles/homepage.css';
 
-// Profile image — replace with your actual photo path once provided.
-// Place your image at: src/assets/images/profile.jpg
-// Then change this import to: import profileImg from '../assets/images/profile.jpg';
-const profileImg = null;
+import profileImg from '../assets/profile.jpg';
 
 export default function HomePage() {
   const navigate = useNavigate();

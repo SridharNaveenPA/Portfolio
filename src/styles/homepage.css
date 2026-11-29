@@ -80,14 +80,10 @@
 
 .hero__name {
   font-size: clamp(var(--text-4xl), 7vw, var(--text-6xl));
-  font-weight: var(--font-light);
+  font-weight: var(--font-semibold);
   letter-spacing: -0.04em;
   line-height: 1.0;
   color: var(--color-text-primary);
-}
-
-.hero__name span {
-  font-weight: var(--font-semibold);
 }
 
 .hero__title {
